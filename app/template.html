@@ -1,0 +1,15 @@
+<html><meta charset=utf-8><style>html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
+body{background:url(@@BG@@) center/cover;position:relative;direction:rtl}
+#z{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+#t{font-family:@@FONT@@;font-weight:@@WEIGHT@@;line-height:@@LH@@;color:@@COLOR@@;text-shadow:@@SHADOW@@;width:100%}
+#a{position:absolute;left:0;right:0;text-align:center;font-family:Amiri;color:@@ACOL@@;font-size:@@ASIZE@@px;opacity:.85}
+.sig{position:absolute;left:0;right:0;bottom:@@SM@@px;text-align:center;font-family:Amiri;font-size:@@SS@@px;color:@@SC@@;opacity:@@SO@@}
+.s,.a,.n{white-space:nowrap}.a{padding-inline-start:2.4em}
+.sig i{display:inline-block;width:@@SS@@px;height:@@SS@@px;margin-left:.45em;vertical-align:-.28em;background:@@SC@@;-webkit-mask:url(@@FEATHER@@) center/contain no-repeat}
+.sig span{direction:ltr;unicode-bidi:embed}</style><body>
+<div id=z style="left:@@X@@px;top:@@Y@@px;width:@@W@@px;height:@@H@@px"><div id=t>@@TEXT@@</div></div>
+<div id=a style="top:@@AY@@px">@@AUTHOR@@</div>
+<div class=sig><i></i>تليجرام: مسوّدة إنسان &nbsp;|&nbsp; <span>@wahdaniyat</span></div>
+<script>let t=document.getElementById('t'),z=document.getElementById('z'),s=@@MAX@@;
+t.style.fontSize=s+'px';while((t.scrollHeight>z.clientHeight||t.scrollWidth>z.clientWidth)&&s>@@MIN@@){s-=2;t.style.fontSize=s+'px'}
+document.title=(t.scrollHeight>z.clientHeight)?'OVERFLOW':'OK '+s;</script></body></html>

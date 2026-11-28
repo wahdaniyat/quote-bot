@@ -1,0 +1,110 @@
+{
+ "id": "red_night",
+ "name_ar": "ليل أحمر",
+ "order": 4,
+ "font": {
+  "family": "Amiri",
+  "weight": 700,
+  "line_height": 1.7,
+  "max_px": 64,
+  "min_px": 34
+ },
+ "text": {
+  "color": "#f5e3d3",
+  "shadow": "0 2px 22px rgba(0,0,0,.9)",
+  "max_chars": 320
+ },
+ "attribution": {
+  "color": "#d9a08e",
+  "size": 30
+ },
+ "signature": {
+  "color": "#d6b787",
+  "opacity": 0.6,
+  "size": 23,
+  "anchor": "bottom-center",
+  "margin": 42
+ },
+ "backgrounds": [
+  {
+   "file": "bg01.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg02.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg03.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg04.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg05.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg06.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg07.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg08.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 930,
+    "w": 880,
+    "h": 250
+   },
+   "min_contrast": 4.5
+  }
+ ]
+}

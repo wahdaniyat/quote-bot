@@ -1,0 +1,16 @@
+<html><meta charset=utf-8><style>html,body{margin:0;width:1080px;height:1350px;overflow:hidden}
+body{background:url(@@BG@@) center/cover;position:relative;direction:rtl}
+#pg{position:absolute;left:0;top:0;width:@@PW@@px;height:@@PH@@px;transform-origin:0 0;transform:matrix3d(@@MATRIX@@);mix-blend-mode:multiply;filter:blur(.35px)}
+#z{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;left:@@ZX@@px;top:@@ZY@@px;width:@@ZW@@px;height:@@ZH@@px}
+#t{text-align:@@TALIGN@@;font-family:@@FONT@@;font-weight:@@WEIGHT@@;line-height:@@LH@@;color:@@COLOR@@;opacity:.9;width:100%}
+#a{position:absolute;left:0;right:0;text-align:center;font-family:Amiri;color:@@ACOL@@;font-size:@@ASIZE@@px;opacity:.8;top:@@AY@@px}
+.sig{position:absolute;left:0;right:0;bottom:@@SM@@px;text-align:center;font-family:Amiri;font-size:@@SS@@px;color:@@SC@@;opacity:@@SO@@}
+.sig i{display:inline-block;width:@@SS@@px;height:@@SS@@px;margin-left:.45em;vertical-align:-.28em;background:@@SC@@;-webkit-mask:url(@@FEATHER@@) center/contain no-repeat}
+.s,.a,.n{white-space:nowrap}.a{padding-inline-start:2.4em}
+.sig span{direction:ltr;unicode-bidi:embed}</style><body>
+<div id=pg><div id=z><div id=t>@@TEXT@@</div></div>
+<div id=a>@@AUTHOR@@</div>
+<div class=sig><i></i>تليجرام: مسوّدة إنسان &nbsp;|&nbsp; <span>@wahdaniyat</span></div></div>
+<script>let t=document.getElementById('t'),z=document.getElementById('z'),s=@@MAX@@;
+t.style.fontSize=s+'px';while((t.scrollHeight>z.clientHeight||t.scrollWidth>z.clientWidth)&&s>@@MIN@@){s-=2;t.style.fontSize=s+'px'}
+document.title=(t.scrollHeight>z.clientHeight)?'OVERFLOW':'OK '+s;</script></body></html>

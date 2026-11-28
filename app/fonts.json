@@ -1,0 +1,12 @@
+[{"id":"amiri","name_ar":"أميري","family":"Amiri","weight":700,"lh":1.8,"max":64},
+{"id":"ruqaa","name_ar":"عارف رقعة","family":"Aref Ruqaa","weight":700,"lh":1.9,"max":64},
+{"id":"naskh","name_ar":"نوتو نسخ","family":"Noto Naskh Arabic","weight":600,"lh":2.0,"max":56},
+{"id":"reem","name_ar":"ريم كوفي","family":"Reem Kufi","weight":500,"lh":1.9,"max":56},
+{"id":"sheh","name_ar":"شهرزاد","family":"Scheherazade New","weight":700,"lh":1.9,"max":64},
+{"id":"lateef","name_ar":"لطيف","family":"Lateef","weight":700,"lh":1.6,"max":76},
+{"id":"markazi","name_ar":"مركزي","family":"Markazi Text","weight":600,"lh":1.6,"max":72},
+{"id":"messiri","name_ar":"المسيري","family":"El Messiri","weight":600,"lh":1.8,"max":54},
+{"id":"mirza","name_ar":"ميرزا","family":"Mirza","weight":700,"lh":1.9,"max":60},
+{"id":"katibeh","name_ar":"كاتبة","family":"Katibeh","weight":400,"lh":1.6,"max":72},
+{"id":"kufam","name_ar":"كوفام","family":"Kufam","weight":500,"lh":1.9,"max":52},
+{"id":"cairo","name_ar":"القاهرة","family":"Cairo","weight":600,"lh":1.9,"max":48}]

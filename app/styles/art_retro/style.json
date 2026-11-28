@@ -1,0 +1,127 @@
+{
+ "id": "art_retro",
+ "name_ar": "ريترو",
+ "desc_ar": "ملصقات قديمة بألوان باهتة",
+ "order": 14,
+ "font": {
+  "family": "Amiri",
+  "weight": 700,
+  "line_height": 1.7,
+  "max_px": 64,
+  "min_px": 34
+ },
+ "text": {
+  "color": "#3b1a14",
+  "shadow": "0 1px 8px rgba(255,255,255,.5)",
+  "max_chars": 320
+ },
+ "attribution": {
+  "color": "#3b1a14",
+  "size": 30
+ },
+ "signature": {
+  "color": "#3b1a14",
+  "opacity": 0.6,
+  "size": 23,
+  "margin": 42,
+  "anchor": "bottom-center"
+ },
+ "backgrounds": [
+  {
+   "file": "bg01.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#2a211a",
+   "shadow": "0 1px 8px rgba(255,255,255,.45)"
+  },
+  {
+   "file": "bg02.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#f6ecd6",
+   "shadow": "0 2px 18px rgba(0,0,0,.85)"
+  },
+  {
+   "file": "bg03.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#2a211a",
+   "shadow": "0 1px 8px rgba(255,255,255,.45)"
+  },
+  {
+   "file": "bg04.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#2a211a",
+   "shadow": "0 1px 8px rgba(255,255,255,.45)"
+  },
+  {
+   "file": "bg05.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#2a211a",
+   "shadow": "0 1px 8px rgba(255,255,255,.45)"
+  },
+  {
+   "file": "bg06.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#f6ecd6",
+   "shadow": "0 2px 18px rgba(0,0,0,.85)"
+  },
+  {
+   "file": "bg07.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#f6ecd6",
+   "shadow": "0 2px 18px rgba(0,0,0,.85)"
+  },
+  {
+   "file": "bg08.jpg",
+   "safe_zone": {
+    "x": 110,
+    "y": 800,
+    "w": 860,
+    "h": 300
+   },
+   "min_contrast": 4.5,
+   "text_color": "#f6ecd6",
+   "shadow": "0 2px 18px rgba(0,0,0,.85)"
+  }
+ ]
+}

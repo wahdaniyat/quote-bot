@@ -1,0 +1,140 @@
+{
+ "id": "threshold",
+ "name_ar": "العتبة",
+ "order": 1,
+ "font": {
+  "family": "Amiri",
+  "weight": 700,
+  "line_height": 1.7,
+  "max_px": 64,
+  "min_px": 34
+ },
+ "text": {
+  "color": "#f3e3be",
+  "shadow": "0 2px 18px rgba(0,0,0,.8)",
+  "max_chars": 320
+ },
+ "attribution": {
+  "color": "#c9a066",
+  "size": 30
+ },
+ "signature": {
+  "color": "#d6b787",
+  "opacity": 0.55,
+  "size": 23,
+  "anchor": "bottom-center",
+  "margin": 42
+ },
+ "backgrounds": [
+  {
+   "file": "bg01.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 895,
+    "w": 880,
+    "h": 260
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg02.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg03.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 1010,
+    "w": 880,
+    "h": 200
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg04.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg05.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg06.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg07.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg08.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg09.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg10.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg11.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  }
+ ]
+}

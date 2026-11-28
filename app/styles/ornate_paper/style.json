@@ -1,0 +1,118 @@
+{
+ "id": "ornate_paper",
+ "name_ar": "ورقي مزخرف",
+ "order": 5,
+ "font": {
+  "family": "Amiri",
+  "weight": 700,
+  "line_height": 1.75,
+  "max_px": 56,
+  "min_px": 30
+ },
+ "text": {
+  "color": "#2a1b10",
+  "shadow": "none",
+  "max_chars": 260
+ },
+ "attribution": {
+  "color": "#6b4423",
+  "size": 26
+ },
+ "signature": {
+  "color": "#5a3b22",
+  "opacity": 0.65,
+  "size": 20,
+  "anchor": "bottom-center",
+  "margin": 150
+ },
+ "backgrounds": [
+  {
+   "file": "bg01.jpg",
+   "safe_zone": {
+    "x": 290,
+    "y": 330,
+    "w": 500,
+    "h": 520
+   },
+   "sig_margin": 375,
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg02.jpg",
+   "safe_zone": {
+    "x": 290,
+    "y": 450,
+    "w": 500,
+    "h": 600
+   },
+   "sig_margin": 170,
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg03.jpg",
+   "safe_zone": {
+    "x": 290,
+    "y": 360,
+    "w": 500,
+    "h": 580
+   },
+   "sig_margin": 256,
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg04.jpg",
+   "safe_zone": {
+    "x": 290,
+    "y": 330,
+    "w": 500,
+    "h": 560
+   },
+   "sig_margin": 274,
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg05.jpg",
+   "safe_zone": {
+    "x": 290,
+    "y": 470,
+    "w": 500,
+    "h": 560
+   },
+   "sig_margin": 148,
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg06.jpg",
+   "safe_zone": {
+    "x": 240,
+    "y": 330,
+    "w": 600,
+    "h": 700
+   },
+   "sig_margin": 130,
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg07.jpg",
+   "safe_zone": {
+    "x": 290,
+    "y": 330,
+    "w": 500,
+    "h": 600
+   },
+   "sig_margin": 220,
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg08.jpg",
+   "safe_zone": {
+    "x": 290,
+    "y": 470,
+    "w": 500,
+    "h": 560
+   },
+   "sig_margin": 148,
+   "min_contrast": 4.5
+  }
+ ]
+}

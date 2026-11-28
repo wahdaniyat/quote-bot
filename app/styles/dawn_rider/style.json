@@ -1,0 +1,130 @@
+{
+ "id": "dawn_rider",
+ "name_ar": "فارس الفجر",
+ "order": 2,
+ "font": {
+  "family": "Amiri",
+  "weight": 700,
+  "line_height": 1.7,
+  "max_px": 64,
+  "min_px": 34
+ },
+ "text": {
+  "color": "#2a1b10",
+  "shadow": "none",
+  "max_chars": 320
+ },
+ "attribution": {
+  "color": "#5a3b22",
+  "size": 30
+ },
+ "signature": {
+  "color": "#4a3220",
+  "opacity": 0.65,
+  "size": 23,
+  "anchor": "bottom-center",
+  "margin": 42
+ },
+ "backgrounds": [
+  {
+   "file": "bg01.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 90,
+    "w": 880,
+    "h": 260
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg02.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg03.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg04.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg05.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg06.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg07.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg08.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg09.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  },
+  {
+   "file": "bg10.jpg",
+   "safe_zone": {
+    "x": 100,
+    "y": 965,
+    "w": 880,
+    "h": 240
+   },
+   "min_contrast": 4.5
+  }
+ ]
+}
